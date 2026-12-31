@@ -1,167 +1,84 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.gif" alt="RaspGrasp" width="100%">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:302d41,100:cba6f7&height=260&section=header&text=RaspGrasp&fontSize=52&fontColor=cdd6f4&animation=fadeIn&fontAlignY=40&desc=Karim%20Mohamed%20El-Shamy%20%20Independent%20Software%20Developer&descAlignY=58&descSize=16&descColor=b4befe" width="100%"/>
+<h1 align="center">Karim Mohamed</h1>
+<p align="center">Systems programming &nbsp;·&nbsp; Cairo</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=900&color=CBA6F7&center=true&vCenter=true&width=560&lines=independent+software+developer;learning+rust+%2B+c;building+runit-cli;systems+programming+enthusiast;open+to+collaboration" alt="typing" />
+<p align="center">
+  <a href="https://bedrock.site.je"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://bedrock.site.je/documentation">Documentation</a> &nbsp;·&nbsp;
+  <a href="https://bedrock.site.je/library">Library</a> &nbsp;·&nbsp;
+  <a href="https://bedrock.site.je/releases">Releases</a> &nbsp;·&nbsp;
+  <a href="https://marketplace.visualstudio.com/items?itemName=mrDevRussia.bedrock-lang">VS Code</a>
+</p>
 
-<br/>
+<p align="center">
+  <img src="assets/terminal.svg" alt="brcx app.brx --target riscv32 -o app.bin" width="100%">
+</p>
 
-<img src="https://img.shields.io/github/followers/RaspGrasp?label=followers&style=flat-square&color=cba6f7&labelColor=1e1e2e"/>
-<img src="https://img.shields.io/badge/org-codexverse-b4befe?style=flat-square&labelColor=1e1e2e"/>
-<img src="https://img.shields.io/badge/location-egypt-f5c2e7?style=flat-square&labelColor=1e1e2e"/>
-<img src="https://img.shields.io/badge/discord-x4a3-89b4fa?style=flat-square&labelColor=1e1e2e"/>
+BedRock is my language. It compiles straight to machine code for RISC-V, MIPS-32 and x86-64, with no LLVM, no runtime and no C library between the source and the binary.
 
-</div>
+brcx is the compiler, written from scratch in Rust, lexer to backend. Two kernels are written in it, BR3-MK32 and BRX, both for the ESP32-C3. LabelOS is separate: an x86-64 system that boots a PC to its own prompt, with help, ls, cat, mem, run, sysinfo, about, reboot, clear and echo, and runs programs in ring 3.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e1e2e,100:cba6f7&height=3&width=100%"/>
+4.0.0 is out: 106 cases across five targets, 502 of 502 runs passing, eighteen releases since January 2026. The limits are published with the release notes.
 
-<br/>
+<p align="center">
+  <img src="assets/band-blade.gif" alt="The blade edge and its glow" width="100%">
+</p>
 
-<img align="right" src="https://c.tenor.com/L-gQo2N1qQcAAAAj/azusa-nakano-k-on.gif" width="130" alt="Azusa" />
+## Contributions
 
-```text
-karim@RaspGrasp
-──────────────────
-os         : Null linux
-host       : codexverse
-kernel     : rust 1.97.1 / c99
-shell      : Bash
-editor     : gedit
-languages  : rust,BedRock
-role       : independent software developer
-status     : open to collaboration
-```
+<p align="center">
+  <img src="assets/contributions.svg" alt="Contribution graph since June 2025: 444 contributions across 92 active days, longest streak 6 days" width="100%">
+</p>
 
-<br/>
+<p align="center">
+  <img src="assets/band-hand.gif" alt="Her hand on the hilt" width="100%">
+</p>
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+## Selected work
 
-**stack focus**
+**[BedRock Language](https://github.com/RaspGrasp/BedRock-Language-Open-Source)** &nbsp;·&nbsp; [docs](https://bedrock.site.je/documentation) &nbsp;·&nbsp; [library](https://bedrock.site.je/library)  
+The language and its compiler. `peek`, `poke`, `inb`, `outb` and `asm` reach memory and devices with nothing in between.
 
-- systems programming: rust, c
-- cli tooling: python
-- currently deep in rust ownership
-</td>
-<td width="50%" valign="top">
+**[brc3_lib](https://github.com/RaspGrasp/brc3_lib)**  
+Packages for the compiler. `brcx ins <package>` installs one into `./brc3_lib`.
 
-**now building**
+**[BedRock Language Library](https://github.com/RaspGrasp/BedRock-Language-Library)**  
+Bare-metal libraries and examples for the ESP32-C3, with no operating system underneath.
 
-- `runit`: a cross-platform cli assistant
-- `BedRock Language Open Source`: a bare-metal systems language for mips32
+**[RunIT](https://github.com/RaspGrasp/RunIT-CLI-Tool_WINDOWS)** &nbsp;·&nbsp; [Linux](https://github.com/RaspGrasp/RunIT-CLI-Tool_LINUX)  
+A terminal assistant that executes, creates and analyses code files without leaving the shell.
 
-</td>
-</tr>
-</table>
+**[RaspGrasp Website](https://github.com/RaspGrasp/RaspGrasp-Website)**  
+A forum in plain PHP with no framework and no tracking, in English, Arabic and Japanese with full RTL support.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e1e2e,100:cba6f7&height=3&width=100%"/>
+**[Null Linux](https://github.com/RaspGrasp/Null-Linux-Official)**  
+An independent glibc Linux built with Buildroot that fits in a 67 MB ISO.
 
-## projects
+## Toolbox
 
-<table width="100%">
-<tr>
-<td width="70%">
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-161616?style=for-the-badge&logo=rust&logoColor=e8e8e8">
+  <img src="https://img.shields.io/badge/C-161616?style=for-the-badge&logo=c&logoColor=e8e8e8">
+  <img src="https://img.shields.io/badge/BedRock-161616?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABL0lEQVR42u2awRLCMAhEs5n8/y+v98y02hQSkM3VUbuPhQAKkq3y6a34EYDqAEYBjazsAFZOAVZOgVk8rl7TLVBQM+SAqQYwS7Q86kN0B9D78zLcAlxwBab38S4F4Ez9ZPosNUJI4Ag+gLDUCFm4Agdy/PFzZL4GTeD1AHmKTemgTlAABEAABCBjK+w6LPXK4pUCAhADwNHpcyQSjWwOYMSI73bAG7GoUgPUCP3oHsgBCR0Aw/rg4oh+SLyFgL9ZiR2FEKEGHIUQpQge+y0i0i2A6gA0Dr+sA5QDBEAABEAACgNAZQCQAwTAD8DqtMXo9m/t+0borQg2262Q+QDVN0SQESN/5QCvh2VE8bMDsvxD1HRv0JMJNl+ajCTRddsW9R1fEvmMXaTVCQqAAIQ8H5iyL5iftWXDAAAAAElFTkSuQmCC&logoColor=e8e8e8">
+  <img src="https://img.shields.io/badge/Python-161616?style=for-the-badge&logo=python&logoColor=e8e8e8">
+  <img src="https://img.shields.io/badge/PHP-161616?style=for-the-badge&logo=php&logoColor=e8e8e8">
+  <img src="https://img.shields.io/badge/Shell-161616?style=for-the-badge&logo=gnubash&logoColor=e8e8e8">
+  <img src="https://img.shields.io/badge/Linux-161616?style=for-the-badge&logo=linux&logoColor=e8e8e8">
+  <img src="https://img.shields.io/badge/Git-161616?style=for-the-badge&logo=git&logoColor=e8e8e8">
+</p>
 
-**[BedRock Language Open Source](https://github.com/RaspGrasp/BedRock-Language-Open-Source)**
-<br/>minimalist bare-metal systems language
+<p align="center">
+  <img src="assets/band-low.gif" alt="Shoulder and hair, low in the frame" width="100%">
+</p>
 
-</td>
-<td width="30%" align="right">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
+    <img src="assets/rule-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
-![lang](https://img.shields.io/github/languages/top/RaspGrasp/BedRock-Language-Open-Source?style=flat-square&color=cba6f7&labelColor=1e1e2e&label=)
-![stars](https://img.shields.io/github/stars/RaspGrasp/BedRock-Language-Open-Source?style=flat-square&color=f5c2e7&labelColor=1e1e2e)
-
-</td>
-</tr>
-
-<tr><td colspan="2"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e1e2e,100:302d41&height=1&width=100%"/></td></tr>
-
-<tr>
-<td width="70%">
-
-**[runit-cli (windows)](https://github.com/RaspGrasp/RunIT-CLI-Tool_WINDOWS)**
-<br/>smart terminal assistant: executes, creates and analyzes code files
-
-</td>
-<td width="30%" align="right">
-
-![lang](https://img.shields.io/github/languages/top/RaspGrasp/RunIT-CLI-Tool_WINDOWS?style=flat-square&color=cba6f7&labelColor=1e1e2e&label=)
-![stars](https://img.shields.io/github/stars/RaspGrasp/RunIT-CLI-Tool_WINDOWS?style=flat-square&color=f5c2e7&labelColor=1e1e2e)
-
-</td>
-</tr>
-
-<tr><td colspan="2"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e1e2e,100:302d41&height=1&width=100%"/></td></tr>
-
-<tr>
-<td width="70%">
-
-**[runit-cli (linux)](https://github.com/RaspGrasp/RunIT-CLI-Tool_LINUX)**
-<br/>same terminal assistant, ported for linux
-
-</td>
-<td width="30%" align="right">
-
-![lang](https://img.shields.io/github/languages/top/RaspGrasp/RunIT-CLI-Tool_LINUX?style=flat-square&color=cba6f7&labelColor=1e1e2e&label=)
-![stars](https://img.shields.io/github/stars/RaspGrasp/RunIT-CLI-Tool_LINUX?style=flat-square&color=f5c2e7&labelColor=1e1e2e)
-
-</td>
-</tr>
-
-<tr><td colspan="2"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e1e2e,100:302d41&height=1&width=100%"/></td></tr>
-
-<tr>
-<td width="70%">
-
-**[myprotfolio](https://github.com/RaspGrasp/MyProtfolio)**
-<br/>personal portfolio site
-
-</td>
-<td width="30%" align="right">
-
-![lang](https://img.shields.io/github/languages/top/RaspGrasp/MyProtfolio?style=flat-square&color=cba6f7&labelColor=1e1e2e&label=)
-![stars](https://img.shields.io/github/stars/RaspGrasp/MyProtfolio?style=flat-square&color=f5c2e7&labelColor=1e1e2e)
-
-</td>
-</tr>
-</table>
-
-## stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=rust,c,python,html,css,js,git,linux,vscode,github&theme=dark" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e1e2e,100:cba6f7&height=3&width=100%"/>
-
-<img align="left" src="https://c.tenor.com/rM1iCq2m3QkAAAAj/rem-re-zero.gif" width="120" alt="Rem" />
-
-## stats
-
-<div align="center">
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=RaspGrasp&theme=catppuccin-mocha&hide_border=true&v=1" width="70%"/>
-
-<br/><br/>
-</div>
-
-
-## contact
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/discord-x4a3-89b4fa?style=flat-square&labelColor=1e1e2e"/>
-<a href="https://github.com/RaspGrasp"><img src="https://img.shields.io/badge/github-RaspGrasp-cba6f7?style=flat-square&labelColor=1e1e2e"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=RaspGrasp&label=profile+views&color=cba6f7&style=flat-square&labelColor=1e1e2e" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:cba6f7,50:302d41,100:1e1e2e&height=140&section=footer"/>
+<p align="center"><sub>Cairo &nbsp;·&nbsp; open to collaboration</sub></p>
